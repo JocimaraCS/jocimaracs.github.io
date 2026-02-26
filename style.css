@@ -1,0 +1,220 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-width:100%;
+    margin: 0 auto;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(60, 50, 45);
+    background-color: #F1F1F1;
+}
+
+header .line-top-nav{
+    border: 4px solid #457B9D;
+
+}
+
+header .line-bottom-nav {
+    border: 2px solid #457B9D;
+    margin: 0;
+}
+
+header {
+    background-color: #A8DADC;
+    color: #F1FAEE;
+    margin: 0 0 60px 0;
+
+}
+
+hr {
+    border: 1px solid #457B9D;
+    margin: 0;
+}
+
+
+/*----Start  Div "head"*/
+header .head {
+    margin-top: 1rem;
+    background-color: #A8DADC;
+    min-height: 50px;
+}
+
+header .badge {
+    position:absolute; /*position the badge to the right relative to parent container*/
+    right: 50px;
+    background-color: #457B9D;
+    border-radius: 10%;
+    margin:0;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+/*----Finish Div "head"*/
+
+
+
+/*----Start Div introduction and nav*/
+.introduction {
+    margin:0;
+    padding-left: 20px;
+    padding-bottom: 10px;
+}
+
+.navbar-nav {
+    background-color: #A8DADC;
+    display: flex;
+    margin: 0 0 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px dotted #457B9D;;
+    padding: 5px;
+    height: 50px;
+}
+
+.nav-link {
+    font-size: 20px;
+}
+
+a {
+    color: #F1F1F1;
+    margin: 0;
+    text-decoration: none;
+}
+
+.nav-item:hover {
+    background-color: #457B9D;
+}
+/*----Finish Div introduction and nav*/
+
+
+
+/*----Start Div float/ relataed to float property*/
+.float::after{
+  /*display: flow-root; /*flow-root creates a new layout context so parents properly wrap floated children*/
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.float{
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 50px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    max-width: 70%;
+    float: right;
+    margin-right: 100px;
+    
+}
+
+aside {
+    float: left;
+    width: 15%;
+    background-color: #A8DADC;
+    border-left: 5px solid #457B9D;
+    color: #F1F1F1; 
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+
+
+/*-----Start main*/
+#background, #skill, #projects {
+    padding: 10px;
+    margin-left: 30px;
+    margin-bottom: 40px;
+    background-color: #F1FAEE;
+    border: 4px solid #457B9D;
+    border-radius: 5px;
+    line-height: 40px;
+}
+
+#skill ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+}
+
+#projects {
+    display: block;
+}
+
+#projects article {
+    background-color: #A8DADC;
+    border: 3px solid #457B9D;
+    border-radius: 5px;
+    width: 550px;
+    margin: 20px 10px 10px 20px;
+    padding: 10px;
+}
+
+.article-projects {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+/*Finish div float and main*/
+
+/*-----Start footer*/
+footer {
+    position: fixed;
+    bottom: 0;
+    z-index: 1;
+    background-color: rgb(243, 243, 235); 
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 1024px) {
+    aside {
+        display: none;
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
